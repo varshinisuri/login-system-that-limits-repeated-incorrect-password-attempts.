@@ -1,0 +1,2 @@
+# login-system-that-limits-repeated-incorrect-password-attempts.
+This Python project implements a secure login system that restricts repeated incorrect password attempts. Users are given a limited number of chances to enter the correct password. If the maximum number of failed attempts is reached, access is blocked, helping prevent unauthorized entry &amp; demonstrating basic cybersecurity &amp; authentication concepts.
